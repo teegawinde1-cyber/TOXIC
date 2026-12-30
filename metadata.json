@@ -1,0 +1,6 @@
+{
+  "name": "TOXIC",
+  "description": "Assistant TOXIC pour analyser les conversations WhatsApp et SMS et proposer des réponses adaptées.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
